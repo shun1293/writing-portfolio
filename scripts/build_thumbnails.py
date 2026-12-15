@@ -16,6 +16,9 @@ ARTICLES = {
     "natori_shasinnoyomikata1": "https://npi.ac.jp/column/natori_shasinnoyomikata1",
     "bauhaus": "https://ndg.ac.jp/column/bauhaus",
     "fwcomeback": "https://picon.fun/photo/20251120_fwcomeback/",
+    "maslow-hierarchy": "https://studyhacker.net/maslow-hierarchy",
+    "rhetoric-introduction": "https://studyhacker.net/rhetoric-introduction",
+    "mandala-business": "https://studyhacker.net/mandala-business",
 }
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; WritingPortfolio/1.0; +https://github.com/shun1293/writing-portfolio)",
            "Accept": "text/html,application/xhtml+xml,image/avif,image/webp,image/*,*/*"}
